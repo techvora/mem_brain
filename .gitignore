@@ -1,0 +1,51 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.venv
+env/
+venv/
+.brain_env/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+.gsd/
+logs/
+*.log
